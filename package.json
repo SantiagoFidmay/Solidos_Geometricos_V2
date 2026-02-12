@@ -7,6 +7,9 @@
   },
   "keywords": [],
   "author": "Santiago",
-  "license": "ISC",
-  "description": "Programa para cálculo de sólidos geometricos"
+  "license": "MIT",
+  "description": "Programa para cálculo de sólidos geometricos",
+  "dependencies": {
+    "yet": "^0.1.0"
+  }
 }
